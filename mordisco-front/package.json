@@ -63,6 +63,7 @@
   "license": "ISC",
   "type": "commonjs",
   "overrides": {
-  "piscina": "5.3.2"
-}
+    "piscina": "5.3.2",
+    "vite": "7.3.8"
+  }
 }
