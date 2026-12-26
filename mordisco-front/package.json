@@ -64,6 +64,10 @@
   "type": "commonjs",
   "overrides": {
     "piscina": "5.3.2",
-    "vite": "7.3.8"
+    "vite": "7.3.8",
+    "beasties": "0.5.7",
+    "glob@13": "14.0.9",
+    "minimatch@10": "11.0.27",
+    "semver@7": "7.8.6"
   }
 }
